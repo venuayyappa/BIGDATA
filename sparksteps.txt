@@ -1,0 +1,23 @@
+----------------------weather---------------------------
+
+spark-submit weather.py input.txt minimum maximum
+
+cat minimum/*
+
+cat maximum/*
+
+
+
+
+
+--------------------insurance----------------------
+
+spark-submit insurance.py input-insurance.csv construction county 
+
+cat construction/*
+
+cat county/*
+
+------------------wordcount------------------
+
+spark-submit wordcount.py

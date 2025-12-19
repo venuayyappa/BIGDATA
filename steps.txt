@@ -1,0 +1,210 @@
+--------------------------Weather----------------------------------
+
+
+8. Compile all java files (driver.java mapper.java reducer.java)
+javac -d . *.java
+
+
+9. Set driver class in manifest
+echo Main-Class: weather.driver > Manifest.txt
+
+
+
+10. Create an executable jar file
+jar cfm weather.jar Manifest.txt weather/*.class
+
+
+11. input.txt is input file for Weather create Input File
+
+
+12. Run the jar file
+hadoop jar weather.jar input.txt output
+
+
+13. To see the Output
+cat output/*
+
+
+
+--------------------------------earthquake---------------------------------------------
+
+
+
+7. Make the driver.java , mapper.java and reducer.java files
+
+
+
+
+8. Compile all java files (driver.java mapper.java reducer.java)
+javac -d . *.java
+
+
+
+9. Set driver class in manifest
+echo Main-Class: earthquake.driver > Manifest.txt
+
+
+
+10. Create an executable jar file
+jar cfm earthquake.jar Manifest.txt earthquake/*.class
+
+
+
+11. input.csv is input file for earthquake create Input File
+
+
+
+12. Run the jar file
+hadoop jar earthquake.jar input.csv output
+
+
+
+13. To see the Output
+cat output/*
+
+
+
+
+-------------------------------------oddeven-----------------------------------------
+
+
+6. Create a folder oddeven and move to that folder
+
+
+7. Make the driver.java , mapper.java and reducer.java files
+
+
+
+8. Compile all java files (driver.java mapper.java reducer.java)
+javac -d . *.java
+
+
+
+9. Set driver class in manifest
+echo Main-Class: oddeven.driver > Manifest.txt
+
+
+
+10. Create an executable jar file
+jar cfm oddeven.jar Manifest.txt oddeven/*.class
+
+
+
+11. oe.txt is input file for Oddeven create Input File
+echo 1 2 3 4 5 6 7 8 9 10 > input.txt
+
+
+
+12. Run the jar file
+hadoop jar oddeven.jar input.txt output
+
+
+
+13. To see the Output
+cat output2/*
+
+
+------------------------------------------insurance------------------------------------
+
+8. Compile all java files (driver.java mapper.java reducer.java)
+javac -d . *.java
+
+
+
+9. Set driver class in manifest
+echo Main-Class: insurance.driver > Manifest.txt
+
+
+
+10. Create an executable jar file
+jar cfm insurance.jar Manifest.txt insurance/*.class
+
+
+
+
+11. input-insurance.csv is input file for Insurance create Input File
+
+
+
+12. Run the jar file
+hadoop jar insurance.jar input-insurance.csv output
+
+
+
+
+13. To see the Output
+cat output/*
+
+
+-----------------------------employee------------------------------------
+
+
+8. Compile all java files (driver.java mapper.java reducer.java)
+javac -d . *.java
+
+
+9. Set driver class in manifest
+echo Main-Class: employee.driver > Manifest.txt
+
+
+
+10. Create an executable jar file
+jar cfm employee.jar Manifest.txt employee/*.class
+
+
+
+11. input.csv is input file for employee create Input File
+
+
+
+12. Run the jar file
+hadoop jar employee.jar input.csv output
+
+
+
+13. To see the Output
+cat output/*
+
+
+
+---------------------------sales------------------------------------
+
+
+
+7. Make the driver.java , mapper.java and reducer.java files
+
+
+8. Compile all java files (driver.java mapper.java reducer.java)
+javac -d . *.java
+
+
+
+9. Set driver class in manifest
+echo Main-Class: sales.driver > Manifest.txt
+
+
+
+10. Create an executable jar file
+jar cfm sales.jar Manifest.txt sales/*.class
+
+
+
+11. sales.txt is input file for Sales create Input File
+
+
+
+12. Run the jar file
+hadoop jar sales.jar sales.txt output
+
+
+
+13. To see the Output
+cat output/*
+
+
+
+
+
+
+
+
